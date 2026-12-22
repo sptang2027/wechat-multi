@@ -204,7 +204,3 @@ Requirements: macOS 12+, WeChat 4.x. macOS only — on Windows WeChat allows mul
 ## License
 
 MIT（脚本部分）。图标仅作识别用途。
-
----
-
-如果这个脚本省了你的事，愿意顺手给本仓库点个 Star 吗？（不点也没事，直接忽略就行）
