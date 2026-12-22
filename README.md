@@ -49,7 +49,7 @@ nohup /Applications/WeChat.app/Contents/MacOS/WeChat &
 
 不想碰终端的人，直接下打包好的安装器（6.1MB，里面没有微信本体）：
 
-**[下载安装包（Releases）](https://github.com/sptang2026/wechat-multi/releases/latest)** —— 文件名 `wechat-shuangkai.dmg`（GitHub 的附件名只支持 ASCII），下载后双击，卷宗名和里面的 App 都叫「微信双开」。
+**[下载安装包（Releases）](https://github.com/sptang2027/wechat-multi/releases/latest)** —— 文件名 `wechat-shuangkai.dmg`（GitHub 的附件名只支持 ASCII），下载后双击，卷宗名和里面的 App 都叫「微信双开」。
 
 1. 双击 dmg → 把「微信双开.app」拖进「应用程序」
 2. 双击「微信双开」（首次提示「无法验证开发者」就右键 → 打开）
@@ -191,7 +191,7 @@ WeChat 4.x on macOS blocks a second launch of the same app (the second process e
 The official `/Applications/WeChat.app` is only read, never modified. Data goes to a separate container, so both accounts stay logged in. Seven gradient icon presets are included; icon geometry matches the official icon exactly (819 px tile, 612 px bubbles on a 1024 canvas).
 
 ```sh
-git clone https://github.com/sptang2026/wechat-multi.git
+git clone https://github.com/sptang2027/wechat-multi.git
 cd wechat-multi && ./install.command
 ```
 

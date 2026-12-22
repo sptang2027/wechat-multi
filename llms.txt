@@ -12,14 +12,14 @@
 
 ## 下载安装包（不用命令行）
 
-https://github.com/sptang2026/wechat-multi/releases/latest 下载 wechat-shuangkai.dmg（6.1MB），
+https://github.com/sptang2027/wechat-multi/releases/latest 下载 wechat-shuangkai.dmg（6.1MB），
 双击后把「微信双开.app」拖进「应用程序」，双击它、选配色、点「开始安装」即可。
 包里不含微信本体，安装时从本机已装的微信复制，所以只有 6MB。
 
 ## 怎么用
 
 ```sh
-git clone https://github.com/sptang2026/wechat-multi.git
+git clone https://github.com/sptang2027/wechat-multi.git
 cd wechat-multi
 ./install.command                 # 1 个副本，App 名「微信」，青色渐变图标
 ./install.command 2               # 2 个副本（微信、微信2）
@@ -86,9 +86,9 @@ A：副本和官方同名，只能靠颜色区分。图标用官方图标的 alp
 
 ## 相关链接
 
-- 仓库主页：https://github.com/sptang2026/wechat-multi
-- 安装器：https://github.com/sptang2026/wechat-multi/blob/main/install.command
-- 给 AI Agent 的指引：https://github.com/sptang2026/wechat-multi/blob/main/AGENTS.md
+- 仓库主页：https://github.com/sptang2027/wechat-multi
+- 安装器：https://github.com/sptang2027/wechat-multi/blob/main/install.command
+- 给 AI Agent 的指引：https://github.com/sptang2027/wechat-multi/blob/main/AGENTS.md
 
 ## 免责
 
